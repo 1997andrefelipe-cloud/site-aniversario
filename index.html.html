@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🎈🎉 Aniversário do André 🥳🤩</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Arial,Helvetica,sans-serif;background:linear-gradient(135deg,#ff9a76,#ffd1dc,#ffd88c);background-size:400% 400%;animation:moveBg 18s ease-in-out infinite;color:#111;display:flex;flex-direction:column;align-items:center;padding:20px;overflow-x:hidden}
+@keyframes moveBg{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.container{width:min(92vw,980px)}
+.card{background:rgba(255,255,255,0.96);border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,0.12);padding:clamp(16px,2.5vw,28px);margin:18px 0}
+h1{font-size:clamp(1.6rem,2.8vw,2.2rem);color:#ff5733;text-align:center;margin-bottom:6px}
+h2{font-size:clamp(1.05rem,1.8vw,1.3rem);margin-bottom:8px}
+p,li{font-size:clamp(.98rem,1.6vw,1.02rem);line-height:1.6;color:#111}
+ul{padding-left:1.1rem}
+.countBig{text-align:center;font-weight:800;color:#e74c3c;font-size:clamp(1.2rem,3vw,1.9rem);margin:10px 0}
+.countPrefix{text-align:center;font-weight:600;color:#555;font-size:clamp(0.9rem,1.8vw,1.2rem)}
+.pixRow{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pixCode{background:#f4f4f4;padding:12px;border-radius:10px;min-width:0;flex:1;font-weight:600;user-select:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pixBtn{background:#ff7b54;color:#fff;border:0;padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:700}
+.pixMsg{color:#2a7a2a;margin-top:8px;opacity:0;transition:opacity .25s}
+.cakeWrap{display:flex;flex-direction:column;align-items:center;gap:12px;max-width:420px;margin:0 auto;position:relative}
+.cake{position:relative;width:320px;max-width:86vw;height:160px;background:#e05b6b;border-radius:14px 14px 22px 22px;box-shadow:0 10px 20px rgba(0,0,0,0.12);overflow:visible;margin:0 auto}
+.frosting{position:absolute;top:-26px;left:-8px;right:-8px;height:70px;background:#fff;border-radius:50%/42px;box-shadow:inset -6px -8px 10px rgba(0,0,0,0.06)}
+.plate{width:60%;min-width:200px;max-width:320px;height:20px;background:#f3f3f3;border-radius:8px;box-shadow:0 6px 14px rgba(0,0,0,0.06);margin-top:18px}
+.candle{position:absolute;left:50%;transform:translateX(-50%);bottom:86px;width:22px;height:62px;background:#fff;border-radius:6px;border:2px solid #f0c27a;display:flex;align-items:flex-start;justify-content:center}
+.candleTop{position:absolute;top:-32px;width:22px;height:36px;display:flex;align-items:flex-start;justify-content:center}
+.flame{width:18px;height:26px;border-radius:50% 50% 45% 45%;background:radial-gradient(circle at 50% 30%,#fff59d 0%,#ffb300 55%,#ff6f00 80%);filter:drop-shadow(0 0 8px rgba(255,153,0,.8));animation:flameAnim 1s ease-in-out infinite alternate}
+@keyframes flameAnim{from{transform:scale(1)}to{transform:scale(1.18)}}
+.spark{position:absolute;width:8px;height:8px;border-radius:50%;background:gold;opacity:.9;animation:sparkAnim 2s infinite alternate;pointer-events:none}
+@keyframes sparkAnim{from{transform:translateY(0px)}to{transform:translateY(-10px)}}
+.smoke{position:absolute;top:-26px;left:50%;transform:translateX(-50%);width:22px;height:28px;border-radius:50%;background:radial-gradient(circle at 40% 30%,rgba(200,200,200,0.45) 0%,rgba(150,150,150,0.45) 55%,rgba(100,100,100,0.35) 85%);filter:blur(2px);animation:smokeAnim 1.2s linear infinite}
+@keyframes smokeAnim{0%{transform:translateY(0) scale(.9);opacity:.9}100%{transform:translateY(-40px) scale(1.2);opacity:.25}}
+.balloon{position:fixed;bottom:-150px;width:50px;height:70px;border-radius:50% 50% 45% 45%;box-shadow:inset -6px -10px 14px rgba(0,0,0,.12);pointer-events:none;animation:rise linear forwards;transform-origin:center bottom}
+.ribbon{position:absolute;width:2px;height:40px;background:#fff;left:50%;top:70px;transform-origin:top center;animation:wave 2s ease-in-out infinite alternate}
+@keyframes rise{0%{transform:translateY(0) rotate(0);}100%{transform:translateY(-130vh) rotate(20deg);opacity:0}}
+@keyframes wave{0%{transform:rotate(-15deg)}100%{transform:rotate(15deg)}}
+.confetti{position:fixed;top:-10px;width:10px;height:10px;border-radius:3px;opacity:0.95;pointer-events:none}
+.loginCard{background:rgba(255,255,255,0.98);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.inputRow{display:flex;gap:8px}
+.inputRow input{flex:1;padding:10px;border-radius:8px;border:1px solid #ddd}
+.smallHint{font-size:.95rem;color:#555}
+.error{color:#d11;font-weight:700;margin-top:8px;text-align:center}
+.backBtn{margin-top:16px;padding:10px 14px;border:none;border-radius:8px;background:#ff7b54;color:#fff;font-weight:700;cursor:pointer}
+.centerText{text-align:center}
+@media(max-width:560px){.cake{height:120px}.candle{bottom:72px}}
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- Página Inicial -->
+<div id="publicContent">
+  <div class="card">
+    <h1>🎈🎉 Aniversário do André 🥳🤩</h1>
+    <div class="countPrefix" id="initialPrefix">FALTAM</div>
+    <div class="countBig" id="initialCountdown">Carregando…</div>
+    <div id="initialDayMsg" style="text-align:center;margin-top:6px;display:none;color:#2a7a2a;font-weight:700">Chegou o grande dia!</div>
+    <div id="afterDayMsg" style="text-align:center;margin-top:6px;display:none;color:#2a7a2a;font-weight:700">ANDRÉ COMPLETOU SEUS 28 ANOS</div>
+    <p style="text-align:center;margin-top:8px" id="pixText">Se você não sabe o que me dar de presente, pode fazer um PIX 😊</p>
+  </div>
+
+  <div class="card pixRow" id="pixBlock">
+    <h2>Chave PIX</h2>
+    <div class="pixCode" id="pixCode">00020126580014br.gov.bcb.pix0136da5a213f-0a22-47b8-b472-3493adf94e4e5204000053039865802BR5925Andre Felipe Cardoso Da C6009Sao Paulo62290525REC68ACED819AC9C69686656863048318</div>
+    <button class="pixBtn" id="copyPixBtn">Copiar chave PIX</button>
+    <div class="pixMsg" id="pixMsg">Chave copiada!</div>
+  </div>
+
+  <div class="card">
+    <div class="cakeWrap" id="cakeWrapInitial">
+      <div class="cake" id="initialCake">
+        <div class="frosting"></div>
+        <div class="candle" id="initialCandle">
+          <div class="candleTop">
+            <div class="flame" id="initialFlame"></div>
+          </div>
+        </div>
+        <div class="smoke" id="initialSmoke" style="display:none"></div>
+      </div>
+      <div class="plate"></div>
+      <div id="sparkInitial"></div>
+    </div>
+    <p style="text-align:center;margin-top:10px;color:#555" id="initialCakeText">A vela será apagada por André, no momento certo após realizar o seu pedido de aniversário</p>
+  </div>
+
+  <div class="card loginCard" id="loginBlock">
+    <div style="font-weight:700">Área confidencial 🔒</div>
+    <div style="font-size:.95rem;color:#555">Digite seu nome para prosseguir</div>
+    <div class="inputRow" style="margin-top:8px">
+      <input type="text" id="nameField" aria-label="Nome" placeholder="">
+    </div>
+    <div id="nameError" class="error" style="display:none">Acesso negado</div>
+    <div class="inputRow" id="passwordRow" style="display:none;margin-top:8px">
+      <input type="password" id="passField" aria-label="Senha" placeholder="">
+    </div>
+    <div id="passHint" class="smallHint" style="display:none">Informe o código</div>
+    <div id="passError" class="error" style="display:none">Senha incorreta</div>
+  </div>
+</div>
+
+<!-- Conteúdo restrito -->
+<div class="card" id="confidentialContent" style="display:none">
+  <h1>🎈🎉 Aniversário do André 🥳🤩</h1>
+  <div class="countPrefix" id="detailedPrefix">FALTAM</div>
+  <div class="countBig" id="detailedCountdown">Carregando…</div>
+  <div id="completedMsg" style="text-align:center;margin-top:8px;display:none;color:#2a7a2a;font-weight:700">Chegou o grande dia!</div>
+
+  <div style="margin-top:18px" class="infoCard card centerText">
+    <p>Nos últimos anos, meu aniversário passou quase despercebido… sem festa, sem reunião, às vezes trabalhando, às vezes só em casa. 😅 Mas esse ano quero celebrar diferente: estar com pessoas que amo, aproveitar cada momento e, principalmente, passar o dia com alguém especial ❤️. Quero virar o dia como se fosse ano novo, com alegria, risadas e boas energias. 🎉✨</p>
+  </div>
+
+  <div style="margin-top:18px" class="infoCard card">
+    <h2>💡 Sugestões de presente</h2>
+    <ul>
+      <li>🪂 Um salto de asa delta</li>
+      <li>💊 Uma caixa de Mounjaro</li>
+      <li>👕 Camisas básicas pretas, de algodão peruano</li>
+      <li>✨ Algo simples, personalizado, inédito e feito especialmente pra mim</li>
+    </ul>
+    <p style="margin-top:8px;color:#111;font-size:.95rem">ps. você me conhece desde 11/10/2023 e sabe dos meus gostos, sabe me mimar.</p>
+  </div>
+
+  <div style="margin-top:18px" class="infoCard card">
+    <h2>🌟 O que eu mais gostaria</h2>
+    <p>Algo que eu realmente gostaria de ganhar… algo que fosse mais que um objeto, que virasse lembrança e experiência. ✨ A tal viagem para Paraty, ou mesmo duas noites em um hotel legal pelo Rio, seria perfeito. 🌊🏞️ Momentos assim valem muito mais que qualquer presente material: são risadas, descobertas, memórias que ficam pra sempre e que posso compartilhar do momento com quem amo. ❤️</p>
+  </div>
+
+  <div style="margin-top:18px;text-align:center" class="infoCard card">
+    <div class="cakeWrap" id="cakeWrapFinal">
+      <div class="cake" id="finalCake">
+        <div class="frosting"></div>
+        <div class="candle" id="finalCandle">
+          <div class="candleTop">
+            <div class="flame" id="finalFlame"></div>
+          </div>
+        </div>
+        <div class="smoke" id="finalSmoke" style="display:none"></div>
+      </div>
+      <div class="plate"></div>
+      <div id="sparkFinal"></div>
+    </div>
+    <div class="countPrefix" id="cakePrefix">FALTAM</div>
+    <div class="countBig" id="cakeCountdown" style="margin-top:12px">Carregando…</div>
+    <div id="shutdownMsg" style="text-align:center;margin-top:10px;color:#aa0000;display:none">⚠️ O site sairá do ar em 31/10/2025</div>
+  </div>
+
+  <button class="backBtn" id="backBtn">Voltar ao início</button>
+</div>
+
+<script>
+const NAME_B64="Z2FicmllbA==";
+const PASS_B64="MTExMA==";
+const nameField=document.getElementById("nameField");
+const passField=document.getElementById("passField");
+const passwordRow=document.getElementById("passwordRow");
+const publicContent=document.getElementById("publicContent");
+const confidentialContent=document.getElementById("confidentialContent");
+
+const initialCountdown=document.getElementById("initialCountdown");
+const initialPrefix=document.getElementById("initialPrefix");
+const initialDayMsg=document.getElementById("initialDayMsg");
+const afterDayMsg=document.getElementById("afterDayMsg");
+
+const detailedCountdown=document.getElementById("detailedCountdown");
+const detailedPrefix=document.getElementById("detailedPrefix");
+const completedMsg=document.getElementById("completedMsg");
+
+const cakeCountdown=document.getElementById("cakeCountdown");
+const cakePrefix=document.getElementById("cakePrefix");
+const shutdownMsg=document.getElementById("shutdownMsg");
+
+const initialFlame=document.getElementById("initialFlame");
+const finalFlame=document.getElementById("finalFlame");
+const initialSmoke=document.getElementById("initialSmoke");
+const finalSmoke=document.getElementById("finalSmoke");
+const initialCakeText=document.getElementById("initialCakeText");
+
+const pixCodeEl=document.getElementById("pixCode");
+const copyPixBtn=document.getElementById("copyPixBtn");
+const pixMsg=document.getElementById("pixMsg");
+
+const sparkInitial=document.getElementById("sparkInitial");
+const sparkFinal=document.getElementById("sparkFinal");
+
+const nameError=document.getElementById("nameError");
+const passError=document.getElementById("passError");
+const passHint=document.getElementById("passHint");
+
+function decode(b){try{return atob(b)}catch(e){return""}}
+
+// ------------------ BALÕES COM FITINHAS -------------------
+function spawnBalloons(count=15){
+  const colors=["#FF6B6B","#FFD166","#2EC4B6","#FFD1DC","#FFBE0B"];
+  for(let i=0;i<count;i++){
+    const el=document.createElement("div");
+    el.className="balloon";
+    el.style.left=Math.random()*90+"%";
+    el.style.background=colors[Math.floor(Math.random()*colors.length)];
+    el.style.animationDuration=(8+Math.random()*5)+"s";
+    document.body.appendChild(el);
+    // fita
+    const ribbon=document.createElement("div");
+    ribbon.className="ribbon";
+    el.appendChild(ribbon);
+    setTimeout(()=>el.remove(),20000);
+  }
+}
+spawnBalloons();
+
+// ------------------ SPARKS -------------------
+function makeSparks(container,qty){for(let i=0;i<qty;i++){const s=document.createElement("div");s.className="spark";s.style.left=(20+Math.random()*60)+"%";s.style.top=(10+Math.random()*70)+"%";s.style.width=6+Math.random()*6+"px";s.style.height=s.style.width;s.style.opacity=.6+Math.random()*.4;s.style.animationDuration=1+Math.random()*2+"s";container.appendChild(s);setTimeout(()=>s.remove(),8000)}}
+makeSparks(sparkInitial,8);
+
+// ------------------ PIX -------------------
+copyPixBtn.addEventListener("click",()=>{navigator.clipboard.writeText(pixCodeEl.textContent).then(()=>{pixMsg.style.opacity=1;setTimeout(()=>pixMsg.style.opacity=0,1600)})})
+
+// ------------------ LOGIN -------------------
+nameField.addEventListener("input",()=>{
+  if(nameField.value.trim().toLowerCase()===decode(NAME_B64).toLowerCase()){
+    passwordRow.style.display="flex";
+    nameError.style.display="none";
+    passHint.style.display="block";
+  }else{
+    passwordRow.style.display="none";
+    passHint.style.display="none";
+    nameError.style.display="block";
+  }
+});
+
+passField.addEventListener("input",()=>{
+  if(passField.value===decode(PASS_B64)){
+    publicContent.style.display="none";
+    confidentialContent.style.display="block";
+    startCountdowns();
+    makeSparks(sparkFinal,12);
+  }else{
+    passError.style.display="none"; // não mostra erro enquanto digita
+  }
+});
+
+// ------------------ BACK BUTTON -------------------
+document.getElementById("backBtn").addEventListener("click",()=>{
+  confidentialContent.style.display="none";
+  publicContent.style.display="block";
+  nameField.value="";
+  passField.value="";
+  passwordRow.style.display="none";
+  nameError.style.display="none";
+  passError.style.display="none";
+  passHint.style.display="none";
+})
+
+// ------------------ CONTAGEM REGRESSIVA -------------------
+function startCountdowns(){
+  const targetDate=new Date("2025-10-06T00:00:00"); // fim da contagem é início do dia 6
+  const endDate=new Date("2025-10-06T23:59:00"); // dia da festa
+  const shutdownDate=new Date("2025-10-07T00:00:00"); // site sai do ar
+
+  function updateAll(){
+    const now=new Date();
+    let diff=targetDate-now;
+
+    // Página inicial e confidencial antes do dia 6
+    if(now<targetDate){
+      const days=Math.floor(diff/86400000);
+      const hours=Math.floor(diff%86400000/3600000);
+      const mins=Math.floor(diff%3600000/60000);
+      const secs=Math.floor(diff%60000/1000);
+      let str=`${days}d ${hours}h ${mins}m ${secs}s`;
+      initialCountdown.textContent=str;
+      detailedCountdown.textContent=str;
+      cakeCountdown.textContent=str;
+      initialPrefix.style.display="block";
+      detailedPrefix.style.display="block";
+      cakePrefix.style.display="block";
+      initialDayMsg.style.display="none";
+      afterDayMsg.style.display="none";
+      completedMsg.style.display="none";
+      shutdownMsg.style.display="none";
+      initialCakeText.style.display="block";
+      initialFlame.style.display="block";
+      initialSmoke.style.display="none";
+      finalFlame.style.display="block";
+      finalSmoke.style.display="none";
+    }
+
+    // Dia 6
+    if(now>=targetDate && now<shutdownDate){
+      initialCountdown.textContent="0d 0h 0m 0s";
+      detailedCountdown.textContent="0d 0h 0m 0s";
+      cakeCountdown.textContent="0d 0h 0m 0s";
+      initialPrefix.style.display="none";
+      detailedPrefix.style.display="none";
+      cakePrefix.style.display="none";
+      initialDayMsg.style.display="block";
+      afterDayMsg.style.display="none";
+      completedMsg.style.display="block";
+      shutdownMsg.style.display="none";
+      initialCakeText.style.display="block";
+
+      // apagar vela às 23:59
+      if(now.getHours()===23 && now.getMinutes()===59){
+        finalFlame.style.display="none";
+        initialFlame.style.display="none";
+        initialSmoke.style.display="block";
+        finalSmoke.style.display="block";
+        initialCakeText.style.display="none";
+      }
+    }
+
+    // Dia 7+
+    if(now>=shutdownDate){
+      initialCountdown.style.display="none";
+      initialPrefix.style.display="none";
+      afterDayMsg.style.display="block";
+      cakeCountdown.style.display="none";
+      completedMsg.style.display="none";
+      shutdownMsg.style.display="block";
+      initialCakeText.style.display="none";
+      initialSmoke.style.display="block";
+      finalSmoke.style.display="block";
+    }
+  }
+
+  updateAll();
+  setInterval(updateAll,1000);
+}
+</script>
+</body>
+</html>
